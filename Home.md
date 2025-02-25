@@ -1,1 +1,1 @@
-Welcome to the SPH-API wiki!
+Inoffizielle API um die Daten des hessischen Schulportals abzurufen
